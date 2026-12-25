@@ -1,3 +1,3 @@
-const addNumber = (a, b) => {
-  return a + b;
+const addNumber = (num1, b) => {
+  return num1 + b;
 };
